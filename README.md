@@ -6,6 +6,11 @@
 
 </div>
 
+<div align="center">
+  <p><img src="https://raw.githubusercontent.com/gfazioli/gfazioli/master/glancecard/mantine-extensions-hub.svg" width="880" alt="mantine-extensions-hub at a glance, refreshed daily: commits, releases, stars, issues and pull requests, a year of commit activity, the weekly rhythm, languages, latest commits and releases, contributors" /><br>
+  <sub>Made with <a href="https://github.com/gfazioli/glancecard">glancecard</a> · refreshed daily</sub></p>
+</div>
+
 This repository is dedicated to collecting feedback from visitors of the **[Mantine Extensions Hub](https://mantine-extensions.vercel.app/)**.
 
 Its main purpose is to provide an easy way to suggest **Mantine extensions that are not yet listed** in the Hub. To do this, the repository includes a dedicated **issue template** specifically designed for reporting missing extensions.
