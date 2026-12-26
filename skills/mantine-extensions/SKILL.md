@@ -34,7 +34,7 @@ Break the request into the pieces of interface it needs. For each one, look it u
 2. **An extension fits**: use it. A player, a waveform, an animated background or a 3D effect that you would draw with your own markup and CSS is this case, not the first: the hand-made one does not play, does not respect reduced motion, and has to be maintained.
 3. **Neither fits**: build it with Mantine's components and hooks. Do not bend an extension into something else.
 
-For an open request ("a hero for a music app") pick the one or two extensions that carry the idea, a player and a background for example. A page where everything moves is worse than a page with one good effect.
+For an open request, pick the one or two extensions that carry the idea. A page where everything moves is worse than a page with one good effect.
 
 ## 3. Read before writing
 
