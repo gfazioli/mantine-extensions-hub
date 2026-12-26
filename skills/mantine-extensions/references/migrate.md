@@ -8,7 +8,7 @@ In both directions: change the import, add or remove the package and its `styles
 
 ## Marquee ⇄ @gfazioli/mantine-marquee
 
-Core since 9.0. The extension accepts every core prop, so the import can change alone. These three then need a value to keep the same look:
+Core since 9.0. The extension accepts every core prop, so the import can change alone. To keep the same look, check these:
 
 | Core | Extension |
 | --- | --- |
@@ -32,7 +32,8 @@ Core since 9.3. **`orientation` means the opposite**: in core it is the directio
 | handles are drawn between the panes | write `<Split.Resizer />` between the panes, or set `autoResizers` |
 | `Splitter.Pane` `defaultSize`, `min`, `max`: a number is a **percentage** | `Split.Pane` `initialWidth`, `minWidth`, `maxWidth` (`initialHeight`, `minHeight`, `maxHeight` when stacked): a number is **pixels**, so 50 becomes `"50%"` |
 | the pane that takes the space left | `grow` on that pane |
-| `sizes`, `onSizeChange` on every move | `sizes`, `onSizesChanging` on every move, `onSizesChange` at the end |
+| `sizes={[50, 50]}`: numbers are **shares** | `sizes={['50%', '50%']}`: numbers are **pixels** |
+| `onSizeChange` on every move, each size in the unit it was declared in | `onSizesChanging` on every move, `onSizesChange` at the end, **always in pixels**: do not put them back into `sizes` as percentages |
 | `splitterRef` | `splitRef` |
 | `onCollapseChange(index, collapsed)` on the splitter | `onCollapseChange(collapsed)` on the pane |
 | `handleColor`, `lineSize`, `withHandle` | `color`, `size`, `withKnob` |
@@ -115,7 +116,7 @@ Core since 9.9. Same name, so rename one import if both are in a file.
 | `size` in rem or CSS, 160 by default | the same, and `xs` to `xl` |
 | `bg`, `bdrs` style props | `background`, `radius` |
 | `color` black by default | `dark` by default |
-| `logo` | `logo`, or `image` with a URL, which stays in the downloaded file |
+| `logo` | `logo`, or `image` with a URL, which stays in the downloaded file (for PNG, JPEG and WebP, if its server allows CORS) |
 | `encodeQR` | `getQRCodeMatrix` |
 | `theme.components.QRCode` | `theme.components.GfQRCode` |
 
@@ -128,7 +129,8 @@ Core since 9.7, in `@mantine/code-highlight`.
 | JsonViewer | JsonTree |
 | --- | --- |
 | `value` | `data` |
-| `defaultExpandDepth` | `defaultExpanded` with `maxDepth` |
+| the root is open and shows its children (`defaultExpandDepth` 1 by default) | **closed** by default: `defaultExpanded maxDepth={1}` for the same view |
+| `defaultExpandDepth={3}` | `defaultExpanded maxDepth={3}`; 0 becomes 1, since core never closes the root |
 | `expandedPaths`, `onExpandedPathsChange` | `expanded`, `onExpandedChange`: the paths are written differently, start from `root` |
 | `onValueSelect(path[], value)` | `onNodeClick(path, value)`, the path as a string |
 | `withTypes`, `withSize` | `showValueTypes`, `showItemsCount` |
@@ -153,8 +155,8 @@ Core since 9.9.
 | `interval` | `updateFrequency` |
 | `onComplete`, `onTick` | `onCountDownCompleted`, `onTick` |
 | `count`, `formatted.hours` | `totalMilliseconds`, `hours`; `formatted` is a string here |
-| `start` also resumes, `stop` | `start`, `resume`, `pause` |
+| `start` also resumes, and runs again after the end; `stop` | `start`, `resume`, `pause`; `start` after the end needs `restartOnStart` |
 | `reset` stops | `reset` starts again when `enabled` |
 
-`Stat.Countdown` (`value`, `format`, `onFinish`) becomes `Clock.Countdown` (`targetDate`, `format`, `onCountDownCompleted`).
+`Stat.Countdown` (`value`, `format`, `onFinish`) becomes `Clock.Countdown` (`targetDate`, `format`, `onCountDownCompleted`). Core rounds up to the next second: add `roundUp` for the same digits.
 Lost going back: a countdown on a clock face, a displayed countdown from a duration.

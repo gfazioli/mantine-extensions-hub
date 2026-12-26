@@ -30,8 +30,8 @@ Read `package.json`.
 
 Break the request into the pieces of interface it needs. For each one, look it up in the catalogue below and compare both sides:
 
-1. **Mantine is enough**: use Mantine and install nothing. This also settles a tie.
-2. **An extension fits**: use it, rather than writing the effect by hand.
+1. **Mantine is enough**: one of its components does the job. Use it and install no extension. This also settles a tie. A few live in their own package, with their own stylesheet: `@mantine/carousel`, `@mantine/code-highlight`, `@mantine/dates`, `@mantine/notifications`.
+2. **An extension fits**: use it. A player, a waveform, an animated background or a 3D effect that you would draw with your own markup and CSS is this case, not the first: the hand-made one does not play, does not respect reduced motion, and has to be maintained.
 3. **Neither fits**: build it with Mantine's components and hooks. Do not bend an extension into something else.
 
 For an open request ("a hero for a music app") pick the one or two extensions that carry the idea, a player and a background for example. A page where everything moves is worse than a page with one good effect.
@@ -48,7 +48,7 @@ For Mantine itself: https://mantine.dev/llms.txt.
 
 ## 4. Install
 
-- Use the project's package manager, and add only the packages you use: `npm install @gfazioli/mantine-<name>`.
+- Use the project's package manager, and add only the packages you use: `npm install @gfazioli/mantine-<name>`. Add too what the extension's page lists under *Requires* and the project lacks (`dayjs` for Clock, `@tabler/icons-react` for a few others): not every package manager installs it for you.
 - Import the stylesheet once, where the app imports Mantine's, after it. Without it the component renders unstyled, and nothing else warns you:
 
   ```tsx
@@ -126,7 +126,7 @@ To move a component from Mantine core to an extension or back, read [references/
   Choose it when a voice or AI feature needs a face that shows whether it is idle, listening, thinking or speaking, and moves with the sound.
   Mantine is enough when the app is only waiting for something: Loader.
 - **Parallax** (`@gfazioli/mantine-parallax`)
-  Choose it when a card tilts like an Apple TV poster, with light, a moving shadow, layers that float and springs, and has to answer touch, the keyboard or the gyroscope.
+  Choose it when a card tilts like an Apple TV poster, with light, a moving shadow, layers that float and springs, or has to answer touch and the keyboard.
   Mantine is enough when a hover tilt with a glare and a few layers is enough, on Mantine 9.9 or later: Tilt.
 - **Picker** (`@gfazioli/mantine-picker`)
   Choose it when values are chosen on a wheel, as on iOS, above all on touch: a time, a date, a duration, several columns side by side.
@@ -136,7 +136,7 @@ To move a component from Mantine core to an extension or back, read [references/
   Mantine is enough when a plain square code will do: QRCode of @mantine/core.
 - **Reflection** (`@gfazioli/mantine-reflection`)
   Choose it when an image or any element should be mirrored on the floor below it, with a fade, a blur or a water ripple.
-  Mantine is enough when a shadow is enough: the shadow prop of Paper, Card or Image.
+  Mantine is enough when a shadow is enough: the shadow prop of Paper or Card.
 - **RingsProgress** (`@gfazioli/mantine-rings-progress`)
   Choose it when several goals are shown at once as concentric rings, like the Apple Watch, with an entrance, gradients, a glow or a label in the middle.
   Mantine is enough when there is one value, or sections of one ring: RingProgress or SemiCircleProgress.
