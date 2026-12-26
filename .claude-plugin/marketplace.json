@@ -1,0 +1,20 @@
+{
+  "name": "mantine-extensions",
+  "owner": {
+    "name": "Giovambattista Fazioli",
+    "url": "https://github.com/gfazioli"
+  },
+  "metadata": {
+    "description": "Mantine Extensions for coding agents"
+  },
+  "plugins": [
+    {
+      "name": "mantine-extensions",
+      "source": "./",
+      "description": "Helps an agent pick the right Mantine extension, or Mantine alone when that is enough, with the documentation of all of them over MCP",
+      "homepage": "https://mantine-extensions.vercel.app/docs/agents",
+      "license": "MIT",
+      "category": "development"
+    }
+  ]
+}
