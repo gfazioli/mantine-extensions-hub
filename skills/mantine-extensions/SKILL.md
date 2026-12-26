@@ -81,7 +81,7 @@ To move a component from Mantine core to an extension or back, read [references/
   Choose it when one element has to draw the eye with a moving border (beam, glow, pulse, draw, dash), or a border has to show progress.
   Mantine is enough when a static border, a color or a shadow says it: Paper, Card or Button with their own variants.
 - **Clock** (`@gfazioli/mantine-clock`)
-  Choose it when the page shows a time of day (an analog face, a digital clock, several time zones), or a countdown on a clock face or with zero-padded units.
+  Choose it when the page shows a time of day (an analog face, a digital clock, several time zones), or a countdown on a clock face.
   Mantine is enough when it is a plain countdown on Mantine 9.9 or later: useCountdown or Stat.Countdown. To enter a time, TimeInput or TimePicker of @mantine/dates.
 - **Compare** (`@gfazioli/mantine-compare`)
   Choose it when a before and after needs a diagonal divider, a label on each side, a divider that sweeps on its own or limits on its range, or the app runs Mantine 9.0 to 9.8.
@@ -132,8 +132,8 @@ To move a component from Mantine core to an extension or back, read [references/
   Choose it when values are chosen on a wheel, as on iOS, above all on touch: a time, a date, a duration, several columns side by side.
   Mantine is enough when a list, a calendar or typing is quicker: Select, NumberInput, or DatePicker and TimePicker of @mantine/dates.
 - **QRCode** (`@gfazioli/mantine-qr-code`)
-  Choose it when the code is part of the brand (rounded or dotted modules, colors, a logo), people download or copy it as an image, or the app runs Mantine 9.0 to 9.8.
-  Mantine is enough when a plain square code will do: QRCode of @mantine/core.
+  Choose it when the code is part of the brand (rounded or dotted modules and corners, a color for each part, a logo cut out of the modules), people download or copy it as an image, or the app runs Mantine 9.0 to 9.8.
+  Mantine is enough when a square code will do, in a color of yours and with a logo on it: QRCode of @mantine/core.
 - **Reflection** (`@gfazioli/mantine-reflection`)
   Choose it when an image or any element should be mirrored on the floor below it, with a fade, a blur or a water ripple.
   Mantine is enough when a shadow is enough: the shadow prop of Paper or Card.
@@ -153,8 +153,8 @@ To move a component from Mantine core to an extension or back, read [references/
   Choose it when the wait needs its own look: segments of a chosen shape, a neon glow, a gradient, a progress value, several spinners in one.
   Mantine is enough when any spinner will do: Loader, or LoadingOverlay over a block.
 - **Split** (`@gfazioli/mantine-split-pane`)
-  Choose it when the resizer is part of the design, or panes need snap points, sizes in CSS units, a layout that follows the breakpoints, or come from a configuration.
-  Mantine is enough when two or three panes share the room in proportion: Splitter.
+  Choose it when the resizer is part of the design, or panes need snap points or a layout that follows the breakpoints, or come from a configuration.
+  Mantine is enough when panes share the room in proportion, or one keeps a fixed width beside them: Splitter.
 - **TextAnimate** (`@gfazioli/mantine-text-animate`)
   Choose it when text itself moves: it enters by letter, word or line, types itself, scrambles, counts, flips like an airport board or rotates between phrases.
   Mantine is enough when only a number rolls to a new value (RollingNumber), or a whole block fades in (Transition).

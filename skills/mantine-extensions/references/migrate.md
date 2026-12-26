@@ -31,8 +31,8 @@ Core since 9.3. **`orientation` means the opposite**: in core it is the directio
 | `orientation="vertical"` (stacked) | `orientation="horizontal"` |
 | handles are drawn between the panes | write `<Split.Resizer />` between the panes, or set `autoResizers` |
 | `Splitter.Pane` `defaultSize`, `min`, `max`: a number is a **percentage** | `Split.Pane` `initialWidth`, `minWidth`, `maxWidth` (`initialHeight`, `minHeight`, `maxHeight` when stacked): a number is **pixels**, so 50 becomes `"50%"` |
-| the pane that takes the space left | `grow` on that pane |
-| `sizes={[50, 50]}`: numbers are **shares** | `sizes={['50%', '50%']}`: numbers are **pixels** |
+| beside a fixed pane (`"240px"`), a number is a share of **what is left** | keep `"240px"`, and give the other pane `grow` instead of a size: as `"100%"` it would squeeze the fixed one |
+| `sizes={[50, 50]}`: numbers are **shares** | `sizes={['50%', '50%']}`: numbers are **pixels**. Beside a fixed pane use `grow`, as above, not a percentage |
 | `onSizeChange` on every move, each size in the unit it was declared in | `onSizesChanging` on every move, `onSizesChange` at the end, **always in pixels**: do not put them back into `sizes` as percentages |
 | `splitterRef` | `splitRef` |
 | `onCollapseChange(index, collapsed)` on the splitter | `onCollapseChange(collapsed)` on the pane |
@@ -102,6 +102,7 @@ Core since 9.9.
 | a press anywhere moves the divider | `changePositionOnPress` |
 | `keyboardStep` 5 by default | 1 by default |
 | the height comes from `h` or a style | `aspectRatio`, `"16/9"` by default |
+| square corners | rounded, `md` by default: `radius={0}` |
 | `position`, `defaultPosition`, `onPositionChange`, `handle`, `withHandle`, `transition`, `disabled` | same names |
 
 Lost going back: diagonal dividers, labels, `autoPlay`, drag bounds, `handleOnly`.
@@ -139,6 +140,7 @@ Core since 9.7, in `@mantine/code-highlight`.
 | `highlightItems` map | `highlightNode` function |
 | `fontSize`, `radius` | `size`, `borderRadius` |
 | `indentWidth` 16 by default | 32 by default |
+| `maxDisplayLength` 100 by default | off by default: set it for long lists |
 | the root has no name | it is called `root`: `rootName={false}` |
 
 Lost going back: search, editing, Dates, Maps, Sets, functions and other values JSON cannot hold, the title bar, indent guides.
