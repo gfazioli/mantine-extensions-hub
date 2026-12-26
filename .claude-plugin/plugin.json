@@ -1,0 +1,14 @@
+{
+  "name": "mantine-extensions",
+  "version": "1.0.0",
+  "description": "Helps an agent pick the right Mantine extension, or Mantine alone when that is enough, with the documentation of all of them over MCP",
+  "author": {
+    "name": "Giovambattista Fazioli",
+    "url": "https://github.com/gfazioli"
+  },
+  "homepage": "https://mantine-extensions.vercel.app/docs/agents",
+  "repository": "https://github.com/gfazioli/mantine-extensions-hub",
+  "license": "MIT",
+  "keywords": ["mantine", "react", "components", "ui"],
+  "mcpServers": "./.mcp.json"
+}

@@ -1,4 +1,4 @@
-# Mantine Extensions Hub – Feedback Repository
+# Mantine Extensions Hub
 
 <div align="center">
 
@@ -11,9 +11,35 @@
   <sub>Made with <a href="https://github.com/gfazioli/glancecard">glancecard</a> · refreshed daily</sub></p>
 </div>
 
-This repository is dedicated to collecting feedback from visitors of the **[Mantine Extensions Hub](https://mantine-extensions.vercel.app/)**.
+The public side of the **[Mantine Extensions Hub](https://mantine-extensions.vercel.app/)**. Two things live here: the plugin that teaches the extensions to your coding agent, and the place to suggest an extension that the Hub does not list yet.
 
-Its main purpose is to provide an easy way to suggest **Mantine extensions that are not yet listed** in the Hub. To do this, the repository includes a dedicated **issue template** specifically designed for reporting missing extensions.
+## For your coding agent
+
+The plugin has a skill, which tells the agent when to reach for an extension and when Mantine alone is enough, and the Hub's MCP server with the documentation of every `@gfazioli/mantine-*` package.
+
+Claude Code:
+
+```bash
+claude plugin marketplace add gfazioli/mantine-extensions-hub
+claude plugin install mantine-extensions@mantine-extensions
+```
+
+Since Claude Code 2.1.275 one line does both, inside a session: `/plugin install mantine-extensions --marketplace gfazioli/mantine-extensions-hub`
+
+Codex:
+
+```bash
+codex plugin marketplace add gfazioli/mantine-extensions-hub
+codex plugin add mantine-extensions@mantine-extensions
+```
+
+Any other agent, the skill alone:
+
+```bash
+npx skills add gfazioli/mantine-extensions-hub
+```
+
+The server's address is `https://mantine-extensions.vercel.app/mcp`, free and with no key. The setup for Claude, Cursor, VS Code, Windsurf and ChatGPT is on the [Hub](https://mantine-extensions.vercel.app/docs/agents).
 
 ## How to suggest a missing Mantine extension
 

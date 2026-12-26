@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mantine-extensions": {
+      "type": "http",
+      "url": "https://mantine-extensions.vercel.app/mcp"
+    }
+  }
+}
