@@ -158,8 +158,3 @@ Core since 9.9.
 
 `Stat.Countdown` (`value`, `format`, `onFinish`) becomes `Clock.Countdown` (`targetDate`, `format`, `onCountDownCompleted`).
 Lost going back: a countdown on a clock face, a displayed countdown from a duration.
-
-## Not a migration
-
-- **CoverFlow** and `@mantine/carousel`: a form control where one cover is chosen, against slides to read. Change only if the purpose changes.
-- **Orb** and `Loader`: the state of a voice or AI feature, against a wait.

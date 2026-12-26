@@ -1,16 +1,16 @@
 ---
 name: mantine-extensions
 description: >
-  Choose and use Mantine Extensions (the @gfazioli/mantine-* React components), or decide that
-  Mantine alone is enough. Use it in a project with @mantine/core whenever a request goes beyond
-  plain forms and layout: a landing page or hero, audio or video player, waveform, logo strip or
-  marquee, 3D or tilting card, flip card, page-turning book, cover flow, animated background,
-  stars, confetti, glass, animated text or border, clock, countdown, iOS wheel picker, before and
-  after slider, split panes, draggable windows, product tour, JSON viewer, QR code, LED display,
-  spinner, activity rings, voice or AI orb, dark mode transition, Finder-like table, macOS dock.
-  Use it before writing any of these by hand, and to move between a Mantine core component and an
-  extension (Marquee, Splitter, Tour, Tilt, CompareSlider, FloatingWindow, QRCode, JsonViewer,
-  useCountdown).
+  Read this before building or restyling a page in a React project that uses Mantine (@mantine/core
+  in package.json): a landing page, a hero, a section of a home page, a player, a dashboard. It
+  says which ready-made component does the job, so that nothing showy is written by hand, and when
+  Mantine alone is enough. Covers audio and video players, waveforms, logo strips and marquees, 3D
+  and tilting cards, flip cards, page-turning books, cover flow, animated backgrounds, stars,
+  confetti, glass, animated text and borders, clocks, countdowns, iOS wheel pickers, before and
+  after sliders, split panes, draggable windows, product tours, JSON viewers, QR codes, LEDs,
+  spinners, activity rings, voice and AI orbs, dark mode transitions, Finder-like tables, a macOS
+  dock. Also for moving between a Mantine core component and a Mantine Extension
+  (@gfazioli/mantine-*).
 license: MIT
 ---
 
@@ -24,7 +24,7 @@ Read `package.json`.
 
 - No `@mantine/core`: do not add Mantine for one effect. Say so, and solve the request with what the project has.
 - `@mantine/core` below 9: the extensions need 9. Tell the user, do not upgrade on your own.
-- Note the exact 9.x version: some core components are recent (Splitter 9.3, Tour and JsonViewer 9.7, Tilt, CompareSlider, QRCode, Stat and useCountdown 9.9).
+- Note the exact 9.x version: some core components are recent (Splitter 9.3, Tour and JsonViewer 9.7, Tilt, CompareSlider, QRCode, Stat.Countdown and useCountdown 9.9).
 
 ## 2. Choose
 
@@ -40,7 +40,7 @@ For an open request ("a hero for a music app") pick the one or two extensions th
 
 Do not write props from memory, and do not copy them from a Mantine component of the same name: they differ (see *Migrating*). Use the first source you have:
 
-1. The `mantine-extensions` MCP server: `get_extension` for the imports, a first example and the outline, then `get_extension` with a `section`, or `get_extension_props`.
+1. The `mantine-extensions` MCP server. The catalogue below is what its `list_extensions` returns, so start at `get_extension`: once for the imports, a first example and the outline, then with a `section`, or `get_extension_props`.
 2. `https://mantine-extensions.vercel.app/llms/mantine-<name>.md`, one page per extension.
 3. After installing, the types in `node_modules/@gfazioli/mantine-<name>/dist/types`.
 
