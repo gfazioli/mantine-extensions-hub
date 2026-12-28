@@ -92,6 +92,9 @@ To move a component from Mantine core to an extension or back, read [references/
 - **DepthSelect** (`@gfazioli/mantine-depth-select`)
   Choose it when a few rich cards (plans, versions, steps) are browsed one at a time as a stack that recedes in depth, like Time Machine.
   Mantine is enough when the options are short labels (SegmentedControl, Select) or have to be compared side by side (SimpleGrid of Card, Radio.Card).
+- **DotMap** (`@gfazioli/mantine-dot-map`)
+  Choose it when data belongs to places in the world: values by country, offices or servers, routes between cities, on a dotted map of the world or of one continent, with tooltips, keyboard access and an optional legend.
+  Mantine is enough when people compare a few countries by number: BarChart of @mantine/charts, or Table. For streets, zoom or panning neither fits: use a map library.
 - **DynamicIsland** (`@gfazioli/mantine-dynamic-island`)
   Choose it when something keeps running while people move around the app (an upload, a timer, a track, an agent) and belongs in one pill in the header that opens into controls.
   Mantine is enough when it is a message that comes and goes (@mantine/notifications) or progress inside the page (Progress).

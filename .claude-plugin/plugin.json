@@ -1,6 +1,6 @@
 {
   "name": "mantine-extensions",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Helps an agent pick the right Mantine extension, or Mantine alone when that is enough, with the documentation of all of them over MCP",
   "author": {
     "name": "Giovambattista Fazioli",
