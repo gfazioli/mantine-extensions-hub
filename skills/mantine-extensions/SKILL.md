@@ -75,7 +75,7 @@ To move a component from Mantine core to an extension or back, read [references/
   Choose it when a page plays sound and should look like the rest of the app: a player with a waveform, a live spectrum, speed and volume, captions, or your own controls on the headless useAudio hook.
   Mantine is enough when the browser’s own <audio controls> in a Card will do. Mantine has no audio player.
 - **Book** (`@gfazioli/mantine-book`)
-  Choose it when pages have to turn like paper, dragged from any point of the edge: a brochure, a comic, a portfolio, a storybook.
+  Choose it when pages have to turn like paper, dragged from any point of the edge: a magazine, a brochure, a comic, a portfolio, a storybook.
   Mantine is enough when the content is read one slide after the other (@mantine/carousel) or page by page (Pagination).
 - **BorderAnimate** (`@gfazioli/mantine-border-animate`)
   Choose it when one element has to draw the eye with a moving border (beam, glow, pulse, draw, dash), or a border has to show progress.
@@ -92,6 +92,9 @@ To move a component from Mantine core to an extension or back, read [references/
 - **DepthSelect** (`@gfazioli/mantine-depth-select`)
   Choose it when a few rich cards (plans, versions, steps) are browsed one at a time as a stack that recedes in depth, like Time Machine.
   Mantine is enough when the options are short labels (SegmentedControl, Select) or have to be compared side by side (SimpleGrid of Card, Radio.Card).
+- **Device** (`@gfazioli/mantine-device`)
+  Choose it when an interface is shown on the thing it runs on: a phone, tablet, laptop, watch, browser or window around live components, for a landing page, a preview of a theme or a responsive view.
+  Mantine is enough when it is a plain screenshot with a border: Image in a Paper. The bar of a window is a drawing here: for one to drag, resize and close, see Mantine Window (@gfazioli/mantine-window).
 - **DotMap** (`@gfazioli/mantine-dot-map`)
   Choose it when data belongs to places in the world: values by country, offices or servers, routes between cities, on a dotted map of the world or of one continent, with tooltips, keyboard access and an optional legend.
   Mantine is enough when people compare a few countries by number: BarChart of @mantine/charts, or Table. For streets, zoom or panning neither fits: use a map library.
