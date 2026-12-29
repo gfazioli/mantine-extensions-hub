@@ -108,7 +108,7 @@ To move a component from Mantine core to an extension or back, read [references/
   Choose it when a toolbar, a tab bar or a button floats over a photo, a video or moving content and should refract it, like Apple’s Liquid Glass.
   Mantine is enough when a blur is enough (Overlay with blur, or backdrop-filter on Paper), or what is behind is a flat color, where glass shows nothing.
 - **JsonTree** (`@gfazioli/mantine-json-tree`)
-  Choose it when the data is a live JavaScript value (Dates, Maps, Sets, functions, circular references), or has to be searched or edited in place.
+  Choose it when the data is a live JavaScript value (Dates, Maps, Sets, functions), or has to be searched or edited in place.
   Mantine is enough when it is JSON to read: JsonViewer of @mantine/code-highlight. To type JSON in a form, JsonInput.
 - **Led** (`@gfazioli/mantine-led`)
   Choose it when a status light, a panel of them, a dot matrix or a seven-segment display is part of the design: consoles, dashboards, devices.
