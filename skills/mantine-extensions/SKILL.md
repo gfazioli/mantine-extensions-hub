@@ -75,7 +75,7 @@ To move a component from Mantine core to an extension or back, read [references/
   Choose it when a page plays sound and should look like the rest of the app: a player with a waveform, a live spectrum, speed and volume, captions, or your own controls on the headless useAudio hook.
   Mantine is enough when the browser’s own <audio controls> in a Card will do. Mantine has no audio player.
 - **Book** (`@gfazioli/mantine-book`)
-  Choose it when pages have to turn like paper, dragged from any point of the edge: a magazine, a brochure, a comic, a portfolio, a storybook.
+  Choose it when pages have to turn like paper, dragged from anywhere on the page: a magazine, a brochure, a comic, a portfolio, a storybook.
   Mantine is enough when the content is read one slide after the other (@mantine/carousel) or page by page (Pagination).
 - **BorderAnimate** (`@gfazioli/mantine-border-animate`)
   Choose it when one element has to draw the eye with a moving border (beam, glow, pulse, draw, dash), or a border has to show progress.
@@ -170,6 +170,9 @@ To move a component from Mantine core to an extension or back, read [references/
 - **Wallet** (`@gfazioli/mantine-wallet`)
   Choose it when people pick one of a few things they know by sight (payment cards, tickets, boarding passes, memberships) from a stack: it comes out with its details, and the choice can be a field of a form.
   Mantine is enough when the options are rows of text and an icon (Radio.Card, Select), or a single card is shown and nothing is chosen (Card).
+- **WidgetGrid** (`@gfazioli/mantine-widget-grid`)
+  Choose it when people arrange a dashboard themselves and the app saves it: tiles they drag, resize in whole cells, remove, and add back from a gallery, by pointer, touch or keyboard, with undo.
+  Mantine is enough when the page is arranged in code: Grid or SimpleGrid. When a place on the grid means a day or an hour, @mantine/schedule.
 - **Window** (`@gfazioli/mantine-window`)
   Choose it when the app has desktop-style windows: a title bar, resizing from any edge, snapping, position and size kept across reloads, several windows arranged together.
   Mantine is enough when it is one light panel that people drag: FloatingWindow. If it has to block the page, Modal.
